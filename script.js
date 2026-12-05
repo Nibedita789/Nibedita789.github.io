@@ -1,0 +1,678 @@
+/* =====================================
+   NIBEDITA MAHANTA - PORTFOLIO
+   Professional Design + Vida AI Chat
+===================================== */
+
+
+/* ---------- GLOBAL ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f9fb;
+    color: #263445;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    font-family: inherit;
+    cursor: pointer;
+}
+
+
+/* ---------- NAVIGATION ---------- */
+
+.header {
+    width: 100%;
+    background: rgba(255, 255, 255, 0.96);
+    border-bottom: 1px solid #e8ebef;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1150px;
+    margin: auto;
+    padding: 18px 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: 800;
+    color: #203b5b;
+    letter-spacing: -1px;
+}
+
+.logo span {
+    color: #c69b52;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #526174;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #bd914b;
+}
+
+
+/* ---------- HERO SECTION ---------- */
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    background: #edf1f6;
+    padding: 80px 30px;
+}
+
+.hero-content {
+    max-width: 1050px;
+    width: 100%;
+    margin: auto;
+}
+
+.eyebrow {
+    color: #b18a4c;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 6vw, 62px);
+    line-height: 1.2;
+    color: #203b5b;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #b18a4c;
+}
+
+.hero h2 {
+    font-size: 22px;
+    color: #526174;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.hero-description {
+    max-width: 620px;
+    color: #5d6978;
+    font-size: 16px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 23px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.primary-btn {
+    background: #203b5b;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #31577e;
+    transform: translateY(-2px);
+}
+
+.secondary-btn {
+    background: transparent;
+    border: 1px solid #203b5b;
+    color: #203b5b;
+}
+
+.secondary-btn:hover {
+    background: #203b5b;
+    color: white;
+}
+
+.location {
+    margin-top: 25px;
+    color: #738093;
+    font-size: 13px;
+}
+
+
+/* ---------- COMMON SECTIONS ---------- */
+
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 85px 30px;
+}
+
+.section-heading {
+    margin-bottom: 35px;
+}
+
+.section-heading h2 {
+    color: #203b5b;
+    font-size: 32px;
+    line-height: 1.3;
+}
+
+
+/* ---------- ABOUT ---------- */
+
+.about-content {
+    max-width: 800px;
+}
+
+.about-content p {
+    color: #596779;
+    font-size: 16px;
+    margin-bottom: 17px;
+}
+
+
+/* ---------- SKILLS ---------- */
+
+.skills-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.skill-item {
+    background: #ffffff;
+    padding: 23px;
+    border: 1px solid #e6eaf0;
+    border-left: 3px solid #bd984f;
+    border-radius: 5px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.skill-item:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 22px rgba(32, 59, 91, 0.08);
+}
+
+.skill-item h3 {
+    color: #203b5b;
+    font-size: 17px;
+    margin-bottom: 7px;
+}
+
+.skill-item p {
+    color: #697789;
+    font-size: 14px;
+}
+
+
+/* ---------- EDUCATION TIMELINE ---------- */
+
+.education-timeline {
+    max-width: 800px;
+    margin-left: 8px;
+    padding-left: 30px;
+    border-left: 2px solid #c8a76c;
+}
+
+.education-item {
+    position: relative;
+    background: white;
+    border: 1px solid #e7eaf0;
+    border-radius: 5px;
+    padding: 22px;
+    margin-bottom: 25px;
+}
+
+.education-item::before {
+    content: "";
+    position: absolute;
+    left: -39px;
+    top: 27px;
+    width: 14px;
+    height: 14px;
+    background: #bd984f;
+    border: 3px solid #f8f9fb;
+    border-radius: 50%;
+}
+
+.education-year {
+    color: #b18a4c;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.education-item h3 {
+    color: #203b5b;
+    font-size: 18px;
+    margin: 7px 0;
+}
+
+.education-item p {
+    color: #687688;
+    font-size: 14px;
+}
+
+
+/* ---------- PROJECT ---------- */
+
+.project-card {
+    background: white;
+    border: 1px solid #e5e9ef;
+    border-radius: 7px;
+    padding: 32px;
+    max-width: 850px;
+    box-shadow: 0 5px 18px rgba(32, 59, 91, 0.04);
+}
+
+.project-status {
+    display: inline-block;
+    background: #f3ead8;
+    color: #86652e;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 5px 12px;
+    border-radius: 3px;
+    margin-bottom: 16px;
+}
+
+.project-info h3 {
+    color: #203b5b;
+    font-size: 23px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.project-info p {
+    color: #647184;
+    font-size: 15px;
+    margin-bottom: 17px;
+}
+
+.project-info h4 {
+    color: #203b5b;
+    font-size: 15px;
+    margin: 20px 0 8px;
+}
+
+.project-info ul {
+    padding-left: 22px;
+    color: #647184;
+    margin-bottom: 18px;
+}
+
+.project-info li {
+    margin-bottom: 7px;
+}
+
+.project-note {
+    background: #f5f7fa;
+    padding: 13px;
+    border-left: 3px solid #bd984f;
+    font-size: 13px !important;
+}
+
+
+/* ---------- VIDA AI BUDDY ---------- */
+
+.vida-section {
+    background: #edf1f6;
+    max-width: 100%;
+    padding-left: max(30px, calc((100% - 1040px) / 2));
+    padding-right: max(30px, calc((100% - 1040px) / 2));
+}
+
+.vida-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+    max-width: 850px;
+    background: white;
+    border: 1px solid #e2e7ed;
+    border-radius: 8px;
+    padding: 30px;
+}
+
+.vida-avatar {
+    min-width: 75px;
+    width: 75px;
+    height: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #203b5b;
+    color: #e9c987;
+    border-radius: 50%;
+    font-size: 32px;
+    font-weight: 700;
+}
+
+.vida-content {
+    width: 100%;
+}
+
+.vida-content h3 {
+    color: #203b5b;
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.vida-content p {
+    color: #647184;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.vida-content button {
+    margin-top: 10px;
+}
+
+
+/* ---------- VIDA CHAT HEADER ---------- */
+
+.vida-chat {
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #e2e7ed;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.vida-chat-header {
+    background: #203b5b;
+    color: #ffffff;
+    padding: 18px 22px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.vida-chat-header h3 {
+    font-size: 18px;
+    color: #ffffff;
+    margin: 0;
+}
+
+.vida-chat-header p {
+    font-size: 12px;
+    color: #dce4ed;
+    margin: 3px 0 0;
+}
+
+.vida-status {
+    color: #e9c987;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+
+/* ---------- VIDA CHAT MESSAGES ---------- */
+
+.vida-messages {
+    min-height: 220px;
+    max-height: 350px;
+    overflow-y: auto;
+    padding: 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background: #f8f9fb;
+}
+
+.vida-message {
+    max-width: 85%;
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.bot-message {
+    align-self: flex-start;
+    background: #edf1f6;
+    color: #203b5b;
+    border: 1px solid #e2e7ed;
+}
+
+.user-message {
+    align-self: flex-end;
+    background: #203b5b;
+    color: #ffffff;
+}
+
+
+/* ---------- VIDA CHAT INPUT ---------- */
+
+.vida-input-area {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    background: #ffffff;
+    border-top: 1px solid #e8ebef;
+}
+
+.vida-input-area input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 14px;
+    border: 1px solid #d8dee7;
+    border-radius: 5px;
+    font-size: 14px;
+    outline: none;
+    color: #263445;
+}
+
+.vida-input-area input:focus {
+    border-color: #203b5b;
+}
+
+.vida-input-area button {
+    padding: 12px 22px;
+    background: #203b5b;
+    color: #ffffff;
+    border: none;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: background 0.3s ease;
+}
+
+.vida-input-area button:hover {
+    background: #31577e;
+}
+
+.vida-input-area button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.vida-note {
+    text-align: center;
+    color: #8a96a5;
+    font-size: 11px;
+    padding: 9px;
+    background: #ffffff;
+}
+
+
+/* ---------- CONTACT ---------- */
+
+.contact-message {
+    color: #647184;
+    max-width: 650px;
+    margin-bottom: 25px;
+}
+
+.contact-links {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.contact-links a {
+    color: #203b5b;
+    border: 1px solid #203b5b;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: 700;
+    transition: all 0.3s ease;
+}
+
+.contact-links a:hover {
+    color: white;
+    background: #203b5b;
+}
+
+
+/* ---------- FOOTER ---------- */
+
+.footer {
+    text-align: center;
+    padding: 25px 20px;
+    background: #203b5b;
+    color: #dce4ed;
+    font-size: 13px;
+}
+
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+@media (max-width: 768px) {
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 18px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .nav-links a {
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 65px 22px;
+    }
+
+    .hero h2 {
+        font-size: 19px;
+    }
+
+    .section {
+        padding: 65px 22px;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    .skills-list {
+        grid-template-columns: 1fr;
+    }
+
+    .project-card {
+        padding: 22px;
+    }
+
+    .project-info h3 {
+        font-size: 20px;
+    }
+
+    .vida-section {
+        padding: 65px 22px;
+    }
+
+    .vida-card {
+        padding: 23px;
+    }
+
+    .vida-input-area {
+        gap: 7px;
+        padding: 10px;
+    }
+
+    .vida-input-area input {
+        padding: 11px 9px;
+        font-size: 13px;
+    }
+
+    .vida-input-area button {
+        padding: 11px 15px;
+    }
+
+    .vida-message {
+        max-width: 95%;
+    }
+
+}
+
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 33px;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .education-timeline {
+        padding-left: 23px;
+    }
+
+    .education-item::before {
+        left: -32px;
+    }
+
+}
